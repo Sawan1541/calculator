@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#calculator {
+    display: grid;
+    gap: 10px;
+    padding: 15px;
+}
+
+#calc-display {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border: 2px solid black;
+}
+
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+    padding: 15px;
+}
+
+button {
+    height: 60px;
+}
+
+#number-buttons {
+    display: contents;
+}
