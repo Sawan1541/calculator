@@ -11,7 +11,7 @@ function multiply(num1, num2) {
 }
 function divide(num1, num2) {
     if (Number(num2) === 0) {
-        return "Error";
+        return "Can't do that";
     }
     return num1/num2;
 }
